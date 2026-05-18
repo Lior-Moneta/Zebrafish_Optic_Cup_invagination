@@ -22,4 +22,4 @@ The theory pipeline for our work on zebrafish optic cup (OC) initial invaginatio
 
 ## Acknowledgements
 
-* Developers of packages mentioned in requirements.txt
+* Developers of packages mentioned in [requirements.txt](requirements.txt)
