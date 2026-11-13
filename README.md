@@ -32,7 +32,7 @@ The theory pipeline for our work on zebrafish optic cup (OC) initial invaginatio
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/liormon/Zebrafish_Optic_Cup_invagination.git
+   git clone https://github.com/Lior-Moneta/Zebrafish_Optic_Cup_invagination.git
    cd Zebrafish_Optic_Cup_invagination
    ```
 
